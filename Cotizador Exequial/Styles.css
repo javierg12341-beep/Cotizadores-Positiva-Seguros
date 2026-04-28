@@ -1,0 +1,1271 @@
+/* Caja general */ 
+.Cont-Gen-Ex {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.Cont-cotiz-Ex {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.Cont-form-Ex {
+    width: 45%;
+    border-radius: 30px;
+    background-color:#FFFFFF;
+    margin-top: 29px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Cont-adi {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.Cont-adi-gen {
+    display: flex;
+    flex-direction: column;
+}
+
+.Cont-adi-title {
+    display: flex;
+}
+
+.Cont-adi-title p {
+    margin: 0;
+    font-size: clamp(11px, 1vw, 14px);
+    font-weight: 500;
+    color: #B3B7C3;
+}
+
+.Cont-adi-radio {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3px;
+}
+
+.radio-adi {
+    width: 18px !important;
+}
+
+.Cont-res-EX {
+    width: 55%;
+    height: auto;
+    border-radius: 30px;
+    background-color:#FFFFFF;
+    margin-top: 29px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(16px, 1.5vw, 20px);
+    font-weight: 600;
+}
+
+.Cont-res-EX h4 {
+    color: #173748;
+    margin: 0;
+}
+
+.Cont-res-EX span {
+    color:#FF7500;
+    margin: 0;
+}
+
+.Cont-form-title {
+    display: flex;
+    flex-direction: column;
+}
+
+.Cont-form-title h1 {
+    font-size: clamp(24px, 4vw, 36px);
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    margin: 0;
+}
+
+.Cont-form-title h1 {
+    color: #173748;
+}
+
+.Cont-form-title span {
+    color:#FF7500;
+}
+
+.Cont-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Cont-plan-Ex {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Cont-plan-Ex p {
+    font-family: "Poppins", sans-serif;
+}
+
+.Cont-plan-Ex a {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: clamp(14px, 1.2vw, 16px);
+    color:#FF7500;
+    font-style: normal;
+}
+
+.Cont-titulo-plan {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+}
+
+.Cont-titulo-plan p {
+    font-weight: 600;
+    color: #B3B7C3;
+    font-size: clamp(11px, 1vw, 14px);
+    text-decoration: underline;
+}
+
+.Cont-gen-plan {
+    display: flex;
+    flex-direction: row;
+}
+
+.Cont-gen-plan .radio {
+    width: 18px;
+}
+
+.Cont-radio {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.Cont-plan-des {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(12px, 1.2vw, 14px);
+}
+
+.Cont-plan-des h3 {
+    margin: 0;
+    font-weight: 500;
+    color: #28283D;
+    font-size: clamp(12px, 1.2vw, 14px);
+}
+
+.Cont-plan-des p {
+    margin: 0;
+    font-weight: 400;
+    color: #B3B7C3;
+}
+
+.Cont-plan-total {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    font-size: clamp(16px, 1.5vw, 20px);
+    font-weight: 600;
+    color: #173748;
+}
+
+.Cont-form-Seg {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: clamp(12px, 1.2vw, 14px);
+}
+
+.form-Ex {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-Ex-camp {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-Ex-camp label {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 500;
+    color: #5D6977;
+}
+
+.Cont-Gen-Ex input {
+    width: 100%;
+    padding: 8px 15px 8px 15px;
+    border-radius: 9px;
+    border: 1px solid #EDEDED;
+}
+
+.Cont-Gen-Ex select {
+    width: 100%;
+    padding: 8px 15px 8px 15px;
+    border-radius: 9px;
+    border: 1px solid #EDEDED;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url('https://positivapruebas.com.co/wp-content/uploads/Cotizador-Exequias-positiva-flecha-arriba.svg');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 400;
+    color: #000000;
+}
+
+.Cont-Gen-Ex select:focus {
+    outline: none;
+    border-color:#FF7500;
+    background-image: url('https://positivapruebas.com.co/wp-content/uploads/Cotizador-Exequias-positiva-flecha-abajo.svg');
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 400;
+    color: #000000;
+}
+
+.Cont-Gen-Ex .date-Ex {
+    width: 100%;
+    padding: 8px 15px 8px 15px;
+    border-radius: 9px;
+    border: 1px solid #EDEDED;
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 400;
+    color: #000000;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* --- ESTILOS PARA PERSONALIZAR EL ÍCONO DEL CALENDARIO --- */
+.Cont-Gen-Ex .date-Ex {
+    background-image: url('https://positivapruebas.com.co/wp-content/uploads/Cotizador-Exequias-positiva-calendario.svg');
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 20px;
+    padding-right: 45px;
+}
+
+.Cont-Gen-Ex .date-Ex::-webkit-calendar-picker-indicator {
+    display: none;
+}
+
+.Cont-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.chekbox-info-Ex {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: #000000;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.chekbox-info-Ex a {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 600;
+    font-style: normal;
+    color:#FF7500;
+}
+
+/* --- ESTILOS UNIFICADOS Y CORREGIDOS PARA TODOS LOS CHECKBOXES --- */
+.chekbox-info-Ex,
+.chekbox-info-po {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-family: "Poppins", sans-serif;
+}
+
+.chekbox-info-Ex {
+    justify-content: space-between;
+}
+
+.chekbox-info-Ex a,
+.chekbox-info-po a {
+    font-weight: 600;
+    color:#FF7500;
+    text-decoration: none;
+}
+
+/* Oculta el input original del checkbox */
+.chekbox-info-Ex input[type="checkbox"],
+.chekbox-info-po input[type="checkbox"] {
+    display: none;
+}
+
+/* Prepara la etiqueta para posicionar el recuadro y el chulito */
+.chekbox-info-Ex label,
+.chekbox-info-po label {
+    position: relative;
+    padding-left: 30px;
+    /* Espacio para el recuadro */
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+/* Estilo para el recuadro (el ::before) */
+.chekbox-info-Ex label::before,
+.chekbox-info-po label::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 3px;
+    /* Posición fija desde arriba, alineada con la primera línea */
+    width: 18px;
+    height: 18px;
+    border: 1px solid #dadada;
+    border-radius: 4px;
+    background-color:#FFFFFF;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+/* Estilo para el chulito (el ::after) */
+.chekbox-info-Ex input[type="checkbox"]:checked+label::after,
+.chekbox-info-po input[type="checkbox"]:checked+label::after {
+    content: "✔";
+    position: absolute;
+    left: 1px;
+    top: 3px;
+    font-size: clamp(12px, 1vw, 14px);
+    font-weight: bold;
+    color:#FFFFFF;
+    line-height: 18px;
+    text-align: center;
+    width: 18px;
+}
+
+/* Estilo del recuadro cuando está marcado */
+.chekbox-info-Ex input[type="checkbox"]:checked+label::before,
+.chekbox-info-po input[type-="checkbox"]:checked+label::before {
+    background-color:#FF7500;
+    border-color:#FF7500;
+}
+
+.chekbox-info-po {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: #000000;
+    justify-content: space-between;
+}
+
+.chekbox-info-po a {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 400;
+    font-style: normal;
+    color:#FF7500;
+}
+
+.chekbox-info-po input[type="checkbox"] {
+    display: none;
+}
+
+.chekbox-info-po label {
+    position: relative;
+    padding-left: 30px;
+    cursor: pointer;
+}
+
+.chekbox-info-po input[type="checkbox"]:checked+label::before {
+    background-color:#FF7500;
+}
+
+.info-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+/* Estilos para Tooltip*/
+.tooltip-cont-Ex {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.tooltip-cont-Ex .tooltip-text {
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    visibility: hidden;
+    width: 400px;
+    background-color:#FFFFFF;
+    color: #000000;
+    text-align: left;
+    border-radius: 6px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid#FF7500;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    z-index: 1;
+    bottom: 111%;
+    left: -239%;
+    margin-left: -373px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+/* Muestra el tooltip cuando el usuario pasa el mouse sobre el contenedor */
+.tooltip-cont-Ex:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* --- MENSAJE DE ERROR PARA VIAJEROS --- */
+.mensaje-error-EX {
+    color: #E60003;
+    display: none;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(11px, 1vw, 12px);
+    font-weight: 500;
+    line-height: 18px;
+    letter-spacing: -0.03em;
+    margin: 0;
+}
+
+.Cont-btn-Ex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo boton */
+.btn-cotiza-EX {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    background-color:#FF7500;
+    color:#FFFFFF;
+    padding: 12px 30px 12px 30px;
+    width: 119px;
+    height: 48px;
+    border: none;
+    border-radius: 7px;
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+}
+
+.btn-eliminar-asegurado {
+    padding: 10px 30px 10px 30px;
+    width: 147px;
+    height: 40px;
+    border-radius: 7px;
+}
+
+.btn-continua-EX {
+    background-color:#FF7500;
+    color:#FFFFFF;
+    width: 119px;
+    height: 48px;
+    border: none;
+    border-radius: 7px;
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+}
+
+.btn-agregar {
+    display: flex;
+    background-color:#FFFFFF;
+    padding: 10px 30px 10px 30px;
+    width: 228px;
+    height: 40px;
+    color:#FF7500;
+    gap: 8px;
+    border-radius: 7px;
+    border: 1px solid#FF7500;
+    justify-content: center;
+    cursor: pointer;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+
+.Cont-costoseg-Ex {
+    display: flex;
+    flex-direction: row;
+    padding: 12px 20px 12px 20px;
+    gap: 2px;
+    background-color: #F7F7F7;
+    border-radius: 5px;
+    height: 78px;
+    align-items: start;
+}
+
+.Cont-cost-EX {
+    display: flex;
+    text-align: end;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: clamp(14px, 1.2vw, 16px);
+    width: 60%;
+}
+
+.Cont-pre-EX {
+    display: flex;
+    flex-direction: column;
+    text-align: end;
+    font-family: "Poppins", sans-serif;
+    width: 40%;
+}
+
+.Cont-pre-EX h4 {
+    font-size: clamp(20px, 2.5vw, 30px);
+    font-weight: 600;
+    margin: 0;
+}
+
+.Cont-pre-EX p {
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 400;
+    margin: 0;
+}
+
+.Cont-dil-EX {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 328px;
+}
+
+.Cont-dil-EX img {
+    width: 89px;
+}
+
+.Cont-dil-EX p {
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+}
+
+.Cont-form-total {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    color: #B3B7C3;
+    padding: 15px 20px 15px 20px;
+    border: 1px solid #F2F2F2;
+    border-radius: 10px;
+    box-shadow: 0px 4px 16px 0px #0000000D;
+}
+
+.form-re-camp {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Crea dos columnas de igual ancho */
+    gap: 20px;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 500;
+    color: #5D6977;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.form-sel-min {
+    width: 40%;
+}
+
+.form-sel-max {
+    width: 60%;
+}
+
+.form-se-maximo {
+    width: 100%;
+}
+
+.form-re-one {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+}
+
+.checkbox-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: clamp(12px, 1.2vw, 14px);
+}
+
+.linea-gris-EX {
+    width: 100%;
+    padding: 0;
+    border: 1px solid #D7E2EE;
+}
+
+.Cont-radio input[type="radio"] {
+    display: none;
+}
+
+.Cont-personas-adi {
+    display: flex;
+    flex-direction: row;
+}
+
+.Cont-des-an {
+    display: flex;
+    flex-direction: column;
+    width: 74.3%;
+}
+
+.Cont-adic-gen {
+    display: none;
+    gap: 10px;
+    flex-direction: column;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    color: #112211;
+}
+
+.Cont-adic-mas {
+    display: none;
+    gap: 10px;
+    flex-direction: column;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    color: #112211;
+}
+
+.Cont-cont-ex {
+    display: flex;
+    flex-direction: row;
+    width: 25.7%;
+    border-radius: 10px;
+    border: 1px solid #DADADA;
+    height: 38px;
+    padding: 3px 13px 3px 13px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.Cont-min {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #EDEDED;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer !important;
+    color:#FFFFFF;
+}
+
+.Cont-cont-ex p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(16px, 1.5vw, 18px);
+    margin: 0;
+}
+
+.Cont-max {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #EDEDED;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer !important;
+    color:#FFFFFF;
+}
+
+.Cont-title-plan {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #173748;
+    font-family: "Poppins", sans-serif;
+}
+
+.Cont-title-plan h6 {
+    font-size: clamp(14px, 1.5vw, 18px);
+    font-weight: 600;
+    margin: 0;
+}
+
+.Cont-title-plan h5 {
+    font-size: clamp(20px, 2.5vw, 24px);
+    font-weight: 700;
+    margin: 0;
+}
+
+.Cont-desc-resul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    color: #173748;
+}
+
+.Cont-desc-ti h6 {
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 700;
+    color: #173748;
+    margin: 0;
+    text-align: left;
+}
+
+.Cont-desc-p p {
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 400;
+    color: #333742;
+    margin: 0;
+    text-align: left;
+}
+
+.Cont-resumen-gen {
+    padding: 29px 20px 29px 20px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #DADADA;
+    border-radius: 10px;
+    gap: 20px;
+}
+
+.Cont-res-to {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    color: #B3B7C3;
+    padding: 20px;
+    border: 1px solid #D9DCE3;
+    border-radius: 10px;
+}
+
+.Cont-boton-ex {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    cursor: pointer;
+    justify-content: center;
+}
+
+.Cont-boton-ag {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn-asegurado {
+    padding: 8px 30px 8px 30px;
+    background-color: #173748;
+    color:#FFFFFF;
+    border-radius: 7px;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-mascotas {
+    padding: 8px 30px 8px 30px;
+    background-color:#FF7500;
+    color:#FFFFFF;
+    border-radius: 7px;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    border: none;
+    cursor: pointer;
+}
+
+.Cont-boton-cont {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+.Cont-boton-resumen {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+.btn-cont {
+    padding: 12px 30px 12px 30px;
+    border-radius: 7px;
+    background-color:#FF7500;
+    color:#FFFFFF;
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-atras {
+    padding: 12px 30px 12px 30px;
+    border-radius: 7px;
+    background-color:#FF7500;
+    color:#FFFFFF;
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-cont {
+    padding: 12px 30px 12px 30px;
+    border-radius: 7px;
+    background-color:#FF7500;
+    color:#FFFFFF;
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    border: none;
+    cursor: pointer;
+}
+
+/*----Hover de los botones--*/
+.btn-hover:hover {
+    background-color: #173748;
+}
+
+.btn-asegurado:hover {
+    background-color:#FF7500;
+}
+
+.btn-agregar:hover {
+    color: #173748;
+    border: 1px solid #173748;
+    background:#FFFFFF;
+}
+
+.btn-eliminar-asegurado:hover {
+    background: #E60003;
+    border: 1px solid #173748;
+}
+
+.vista-resumen-item {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.vista-ingresa-datos {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Cont-form-total-asegurado {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Toast */
+.Toast-Ex {
+    background-color:#FFFFFF;
+    padding: 20px;
+    border-radius: 10px;
+    width: 540px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 2000;
+    font-family: "Poppins", sans-serif;
+    /* Estado inicial: oculto fuera de la pantalla */
+    transform: translateX(120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.5s ease, opacity 0.5s ease, visibility 0.5s;
+}
+
+.linea-nar-EX {
+    border: 2px solid#FF7500;
+    width: 20%;
+}
+
+/* NUEVA CLASE .show: Hace visible el toast con una animación */
+.Toast-Ex.show {
+    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+}
+
+.toast-img-Ex {
+    border-left: 3px solid #E60003;
+    padding-left: 15px;
+    flex-shrink: 0;
+    height: 51px;
+}
+
+.toast-img-Ex img {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.toast-desc-Ex {
+    flex-grow: 1;
+}
+
+.Toast-Ex h3 {
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 600;
+    margin: 0;
+}
+
+.Toast-Ex p {
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 400;
+    margin: 4px 0 0;
+}
+
+.Toast-cierre-ex {
+    background: none;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+}
+
+.Toast-cierre-ex:hover {
+    opacity: 1;
+}
+
+.Toast-cierre-ex img {
+    width: 20px;
+    height: 20px;
+    display: block;
+    position: fixed;
+    top: 20px;
+    right: 8px;
+}
+
+/*Estilos para el pop up*/
+.Fondo-pop-up-EX {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 3000;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.pop-up-Ex {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:#FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    width: 90%;
+    max-width: 486px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.pop-up-cierre-ex {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #f1f1f1;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: clamp(20px, 2vw, 24px);
+    line-height: 32px;
+    color: #555;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pop-up-cierre-ex:hover {
+    background-color: #e0e0e0;
+    color: #000000;
+}
+
+.pop-up-cierre-ex img {
+    width: 33px;
+    height: 33px;
+}
+
+.pop-up-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.pop-up-Ex-img img {
+    width: 98px;
+    height: 98px;
+}
+
+.pop-up-Ex-title h2 {
+    font-size: clamp(20px, 2.5vw, 24px);
+    font-weight: 700;
+    color: #173748;
+    margin: 0;
+}
+
+/* ESTILO PARA LA LÍNEA NARANJA */
+.pop-up-divider {
+    border: none;
+    border-top: 3px solid#FF7500;
+    width: 49px;
+    margin: 4px 0;
+    border-radius: 25px;
+}
+
+.pop-up-Ex-desc p {
+    font-size: clamp(14px, 1.2vw, 16px);
+    line-height: 1.6;
+    color: #173748;
+    margin: 0;
+    font-weight: 400;
+}
+
+.pop-up-soporte {
+    display: none;
+    margin-top: 16px;
+    font-size: clamp(14px, 1.2vw, 16px);
+    color: #173748;
+    width: 100%;
+    font-weight: 400;
+}
+
+.pop-up-soporte a {
+    color:#FF7500;
+    font-weight: 400;
+    text-decoration: underline;
+}
+
+.plan-radio-input {
+    display: none;
+}
+
+.plan-radio-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.form-asegurado-adicional {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* Estilo para cada tarjeta de resumen que se agrega dinámicamente */
+.lista-asegurados-resumen {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid #E0E0E0;
+    border-radius: 10px;
+}
+
+.resumen-agregados {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid #D9DCE3;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.btn-eliminar-asegurado {
+    background-color:#FFFFFF;
+    border: 1px solid #E60003;
+    border-radius: 7px;
+    padding: 10px 30px 10px 30px;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(12px, 1.2vw, 14px);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: #E60003;
+    cursor: pointer;
+}
+
+.resumen-agregados .btn-eliminar-asegurado::before {
+    content: '';
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-image: url('https://positivapruebas.com.co/wp-content/uploads/eliminar.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.beneficiario-radio {
+    display: flex;
+    width: 18px;
+}
+
+.cont-boton-aseg {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.beneficiario-radio {
+    width: 18px !important;
+}
+
+/* --- ESTILOS PARA RADIO BUTTONS --- */
+.Cont-radio input[type="radio"],
+.Cont-adi-radio input[type="radio"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1.5px solid #D9DCE3;
+    background-color:#FFFFFF;
+    cursor: pointer;
+    position: relative;
+    outline: none;
+    margin: 0;
+    padding: 0 !important;
+}
+
+/* Estilo para el círculo interior naranja cuando el radio está seleccionado */
+.Cont-radio input[type="radio"]:checked::before,
+.Cont-adi-radio input[type="radio"]:checked::before {
+    content: '';
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color:#FF7500;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Estilo del borde cuando el radio está seleccionado */
+.Cont-radio input[type="radio"]:checked,
+.Cont-adi-radio input[type="radio"]:checked {
+    border-color:#FF7500;
+}
+
+/* --- Estilos responsive --- */
+@media (max-width: 768px) {
+    .Cont-cotiz-Ex {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .Cont-form-Ex {
+        width: 100%;
+    }
+
+    .Cont-titulo-plan {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .Cont-res-EX {
+        width: 100%;
+    }
+
+    .Cont-desc-resul {
+        grid-template-columns: 1fr;
+    }
+
+    .Cont-boton-ex {
+        flex-direction: column;
+    }
+
+    .Cont-costoseg-Ex {
+        height: 80px;
+    }
+
+    .Cont-pre-EX h4 {
+        font-size: clamp(16px, 2vw, 18px);
+    }
+
+    .form-re-camp {
+        display: grid !important;
+        grid-template-columns: 1fr;
+    }
+}
